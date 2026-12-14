@@ -1,405 +1,330 @@
-🌍 GLOBAL AIRBNB PERFORMANCE DASHBOARD
+# 🌍 Global Airbnb Performance Dashboard
 
-Dashboard Screenshots
+## 📊 Dashboard Screenshots
 
-Page 1 - Airbnb Growth Lifecycle & Market Overview
-https://github.com/chaitanyadataanalyst-data/Airbnb_Powerbi_Dashboard/blob/main/Airbnb%20Dashboard%20Page%201.png
+### Page 1 - Airbnb Growth Lifecycle & Market Overview
 
-Page 2 - Listings, Pricing & Ratings Analysis
-https://github.com/chaitanyadataanalyst-data/Airbnb_Powerbi_Dashboard/blob/main/Airbnb%20Dashboard%20Page%202.1.png
+![Airbnb Dashboard Page 1](https://github.com/chaitanyadataanalyst-data/Airbnb_Powerbi_Dashboard/blob/main/Airbnb%20Dashboard%20Page%201.png)
 
-Page 3 - Detailed Ratings Analysis
-https://github.com/chaitanyadataanalyst-data/Airbnb_Powerbi_Dashboard/blob/main/Airbnb%20Dashboard%20Page%202.2.png
+---
 
-Page 4 - Review Frequency & Trust Analysis
-https://github.com/chaitanyadataanalyst-data/Airbnb_Powerbi_Dashboard/blob/main/Airbnb%20Dashboard%20Page%203.png
+### Page 2 - Listings, Pricing & Ratings Analysis
 
-GitHub Repository
+![Airbnb Dashboard Page 2.1](https://github.com/chaitanyadataanalyst-data/Airbnb_Powerbi_Dashboard/blob/main/Airbnb%20Dashboard%20Page%202.1.png)
+
+---
+
+### Page 3 - Detailed Ratings Analysis
+
+![Airbnb Dashboard Page 2.2](https://github.com/chaitanyadataanalyst-data/Airbnb_Powerbi_Dashboard/blob/main/Airbnb%20Dashboard%20Page%202.2.png)
+
+---
+
+### Page 4 - Review Frequency & Trust Analysis
+
+![Airbnb Dashboard Page 3](https://github.com/chaitanyadataanalyst-data/Airbnb_Powerbi_Dashboard/blob/main/Airbnb%20Dashboard%20Page%203.png)
+
+---
+
+## 🔗 GitHub Repository
 
 https://github.com/chaitanyadataanalyst-data/Airbnb_Powerbi_Dashboard
 
-────────────────────────────────────────────────────────
+---
 
-PROJECT OVERVIEW
+## 📌 Project Overview
 
 The Global Airbnb Performance Dashboard is an interactive Power BI project designed to analyze Airbnb listing performance, market growth, customer ratings, pricing trends, review behavior, and host trust indicators across major cities worldwide.
 
-The dashboard helps stakeholders understand Airbnb's business growth, identify high-performing markets, evaluate property performance, analyze customer satisfaction, and support data-driven decision-making.
+This dashboard helps stakeholders understand Airbnb's business growth, identify high-performing markets, evaluate property performance, analyze customer satisfaction, and support data-driven business decisions.
 
-────────────────────────────────────────────────────────
+---
 
-BUSINESS OBJECTIVES
+## 🎯 Business Objectives
 
-• Analyze Airbnb's growth over time
+- Analyze Airbnb's growth over time
+- Monitor listing performance across cities
+- Compare property types and pricing trends
+- Evaluate customer satisfaction and ratings
+- Analyze review frequency and engagement
+- Understand host verification and trust indicators
+- Identify high-performing Airbnb markets
+- Support strategic business decisions
 
-• Monitor listing performance across cities
+---
 
-• Compare property types and pricing trends
+## 📈 Key Performance Indicators (KPIs)
 
-• Evaluate customer satisfaction and ratings
+| Metric | Value |
+|----------|----------|
+| Total Listings | 279,712 |
+| Total Hosts | 182,024 |
+| Cities Covered | 10 |
+| Property Types | 144 |
+| Total Reviews | 5.37M |
 
-• Analyze review frequency and engagement
+---
 
-• Understand host verification and trust indicators
+## 📊 Dashboard Features
 
-• Identify high-performing Airbnb markets
-
-• Support strategic business decisions
-
-────────────────────────────────────────────────────────
-
-KEY PERFORMANCE INDICATORS (KPIs)
-
-• Total Listings: 279,712
-
-• Total Hosts: 182,024
-
-• Cities Covered: 10
-
-• Property Types: 144
-
-• Total Reviews: 5.37 Million
-
-────────────────────────────────────────────────────────
-
-DASHBOARD FEATURES
-
-1. AIRBNB GROWTH LIFECYCLE ANALYSIS
+### 1️⃣ Airbnb Growth Lifecycle Analysis
 
 Analyzes Airbnb's complete business journey:
 
-• Introduction Stage
+- Introduction Stage
+- Rapid Growth Stage
+- Market Maturity
+- Regulatory Challenges
+- COVID-19 Impact
+- Reinvention Stage
 
-• Rapid Growth Stage
+#### Key Findings
 
-• Market Maturity
+- Airbnb experienced rapid growth between 2011 and 2015.
+- Market growth stabilized in later years.
+- COVID-19 significantly impacted booking activity.
+- Airbnb successfully adapted and continued growth after market recovery.
 
-• Regulatory Challenges
+---
 
-• COVID-19 Impact
+### 2️⃣ City-wise Market Share Analysis
 
-• Reinvention Stage
+Analyzes Airbnb activity across:
 
-Key Findings:
+- Paris
+- New York
+- Sydney
+- Rome
+- Mexico City
+- Bangkok
+- Hong Kong
+- Istanbul
+- Rio de Janeiro
+- Cape Town
 
-• Airbnb experienced rapid growth from 2011 to 2015.
+#### Key Findings
 
-• Market growth stabilized in later years.
+- Paris leads in listings and review volume.
+- New York remains one of Airbnb's most important markets.
+- Major tourism hubs contribute most of Airbnb's activity.
 
-• COVID-19 significantly affected booking activity and market performance.
+---
 
-────────────────────────────────────────────────────────
+### 3️⃣ Property Type Analysis
 
-2. CITY-WISE MARKET SHARE ANALYSIS
+Accommodation categories analyzed:
 
-Analyzes listing distribution and platform activity across:
+- Entire Place
+- Private Room
+- Shared Room
+- Hotel Room
 
-• Paris
+#### Key Findings
 
-• New York
+- Entire Place listings dominate Airbnb inventory.
+- Hotel Rooms command premium prices.
+- Private Rooms appeal to budget-conscious travelers.
 
-• Sydney
+---
 
-• Rome
-
-• Mexico City
-
-• Bangkok
-
-• Hong Kong
-
-• Istanbul
-
-• Rio de Janeiro
-
-• Cape Town
-
-Key Findings:
-
-• Paris leads in listings and review volume.
-
-• New York remains one of Airbnb's strongest global markets.
-
-• Major tourist destinations contribute most to Airbnb activity.
-
-────────────────────────────────────────────────────────
-
-3. PROPERTY TYPE ANALYSIS
-
-Compares accommodation categories:
-
-• Entire Place
-
-• Private Room
-
-• Shared Room
-
-• Hotel Room
-
-Key Findings:
-
-• Entire Place listings dominate Airbnb inventory.
-
-• Hotel Rooms command premium prices.
-
-• Private Rooms remain attractive for budget travelers.
-
-────────────────────────────────────────────────────────
-
-4. PRICING ANALYSIS
+### 4️⃣ Pricing Analysis
 
 Average room prices were compared across accommodation types.
 
-Key Findings:
+#### Key Findings
 
-• Hotel Rooms have the highest average prices.
+| Room Type | Pricing Level |
+|------------|---------------|
+| Hotel Room | Highest |
+| Entire Place | High |
+| Shared Room | Moderate |
+| Private Room | Lowest |
 
-• Entire Places generate strong revenue potential.
+#### Business Impact
 
-• Private Rooms are the lowest-priced option.
+Pricing analysis helps identify revenue opportunities and customer preferences.
 
-• Pricing varies significantly across room categories.
+---
 
-────────────────────────────────────────────────────────
+### 5️⃣ Customer Ratings Analysis
 
-5. CUSTOMER RATINGS ANALYSIS
+Customer ratings evaluated:
 
-Customer ratings were analyzed using:
+- Accuracy
+- Cleanliness
+- Communication
+- Location
+- Value
 
-• Accuracy
+#### Key Findings
 
-• Cleanliness
+- Mexico City achieved the highest overall customer ratings.
+- Rio de Janeiro performed strongly across rating categories.
+- Customer satisfaction varies significantly between cities.
 
-• Communication
+---
 
-• Location
+### 6️⃣ Detailed Ratings Comparison
 
-• Value
+Ratings compared across all cities and categories.
 
-Key Findings:
+#### Analysis Areas
 
-• Mexico City achieved the highest overall ratings.
+- Accuracy Ratings
+- Cleanliness Ratings
+- Communication Ratings
+- Location Ratings
+- Value Ratings
 
-• Rio de Janeiro performed strongly across multiple rating categories.
+#### Key Findings
 
-• Customer satisfaction varies across different cities.
+- Some cities consistently outperform others across all rating categories.
+- Lower-rated cities represent opportunities for operational improvements.
+- Location and Value ratings show noticeable variation across markets.
 
-────────────────────────────────────────────────────────
+---
 
-6. DETAILED CITY RATINGS ANALYSIS
-
-The dashboard compares ratings across all cities.
-
-Analysis Areas:
-
-• Accuracy Ratings
-
-• Cleanliness Ratings
-
-• Communication Ratings
-
-• Location Ratings
-
-• Value Ratings
-
-Key Findings:
-
-• Some cities maintain consistently strong satisfaction scores.
-
-• Lower-performing cities have opportunities to improve host quality and guest experience.
-
-• Location and value ratings show noticeable differences across markets.
-
-────────────────────────────────────────────────────────
-
-7. REVIEW FREQUENCY ANALYSIS
+### 7️⃣ Review Frequency Analysis
 
 This section evaluates customer engagement through review activity.
 
-Key Findings:
+#### Key Findings
 
-• Most customers leave only one review.
+- Most customers submit only one review.
+- 98.8% of reviewers leave three reviews or fewer.
+- Review activity is highly concentrated among occasional reviewers.
+- One account recorded 283 reviews, representing a significant outlier.
 
-• 98.8% of reviewers leave three reviews or fewer.
-
-• Review behavior is dominated by occasional reviewers.
-
-• One user recorded 283 reviews, representing a significant outlier.
-
-Business Impact:
+#### Business Impact
 
 Understanding review frequency helps evaluate customer engagement and platform participation.
 
-────────────────────────────────────────────────────────
+---
 
-8. MONTHLY REVIEW DISTRIBUTION
+### 8️⃣ Monthly Review Distribution Analysis
 
-The dashboard analyzes review activity throughout the year.
+Analyzes review activity throughout the year.
 
-Key Findings:
+#### Key Findings
 
-• Paris and Rome dominate review share between April and August.
+- Paris and Rome dominate review activity from April through August.
+- European summer travel significantly drives review volume.
+- New York experiences increased review activity during November and December.
+- Seasonal travel patterns strongly influence customer reviews.
 
-• European summer travel significantly increases review activity.
+---
 
-• New York experiences increased review activity during November and December.
-
-• Seasonal travel patterns strongly influence customer reviews.
-
-────────────────────────────────────────────────────────
-
-9. TRUST & HOST VERIFICATION ANALYSIS
+### 9️⃣ Trust & Host Verification Analysis
 
 Evaluates host verification and platform trust indicators.
 
-Verification Categories:
+#### Verification Categories
 
-• Identity Verified
+- Identity Verified
+- Identity Not Verified
+- Profile Picture Available
+- No Profile Picture
 
-• Identity Not Verified
+#### Key Findings
 
-• Profile Picture Available
+- More than two-thirds of hosts are identity verified.
+- Nearly all hosts provide at least one trust signal.
+- Anonymous host profiles make up only a small percentage of listings.
 
-• No Profile Picture
+#### Business Impact
 
-Key Findings:
+Strong host verification improves customer confidence and platform trust.
 
-• More than two-thirds of Airbnb hosts are identity verified.
+---
 
-• Nearly all hosts provide at least one trust signal.
+## 💡 Key Business Insights
 
-• Anonymous host profiles represent only a small percentage of listings.
+- Paris, New York, and Sydney contribute a major share of Airbnb activity.
+- Entire Place listings dominate the marketplace.
+- Hotel Rooms command premium pricing.
+- Mexico City and Rio de Janeiro achieve strong customer satisfaction scores.
+- Customer review activity follows seasonal travel patterns.
+- Host verification plays a major role in platform trust.
+- Most customers leave only a small number of reviews.
 
-Business Impact:
+---
 
-Strong verification practices increase customer confidence and improve platform trust.
+## 🎯 Business Recommendations
 
-────────────────────────────────────────────────────────
-
-KEY BUSINESS INSIGHTS
-
-• Paris, New York, and Sydney contribute a large share of Airbnb activity.
-
-• Entire Place listings dominate the marketplace.
-
-• Hotel Rooms command premium pricing.
-
-• Mexico City and Rio de Janeiro achieve strong customer satisfaction scores.
-
-• Customer review activity follows seasonal travel trends.
-
-• Host verification plays a major role in maintaining platform trust.
-
-• Most customers leave only a small number of reviews.
-
-────────────────────────────────────────────────────────
-
-BUSINESS RECOMMENDATIONS
-
-1. Expand High-Performing Markets
-
+### 1. Expand High-Performing Markets
 Increase investment in cities such as Paris, New York, and Sydney where demand remains strong.
 
-2. Improve Lower-Rated Markets
-
+### 2. Improve Lower-Rated Markets
 Focus on improving quality standards and customer experience in lower-rated cities.
 
-3. Strengthen Host Training
-
+### 3. Strengthen Host Training
 Provide host guidance focused on communication, cleanliness, and guest satisfaction.
 
-4. Expand Verification Programs
-
+### 4. Expand Verification Programs
 Continue increasing host verification and trust-building initiatives.
 
-5. Optimize Seasonal Marketing
-
+### 5. Optimize Seasonal Marketing
 Leverage peak travel periods with targeted marketing campaigns.
 
-6. Increase Customer Engagement
+### 6. Increase Customer Engagement
+Encourage repeat reviews and strengthen community participation.
 
-Encourage repeat reviews and community participation to build stronger customer relationships.
+---
 
-────────────────────────────────────────────────────────
+## 🛠️ Tools Used
 
-TOOLS USED
+- Power BI Desktop
+- Power Query
+- DAX
+- Data Modeling
+- Data Visualization
 
-• Power BI Desktop
+---
 
-• Power Query
+## 📚 Skills Demonstrated
 
-• DAX
+- Dashboard Development
+- Business Analysis
+- KPI Reporting
+- Interactive Reporting
+- Data Modeling
+- DAX Calculations
+- Trend Analysis
+- Customer Analytics
+- Market Share Analysis
+- Review Analytics
+- Data Storytelling
 
-• Data Modeling
+---
 
-• Data Visualization
+## 📂 Project Files
 
-────────────────────────────────────────────────────────
+- Airbnb Dataset.xlsx
+- Global Airbnb Performance Dashboard.pbix
+- Airbnb Dashboard Page 1.png
+- Airbnb Dashboard Page 2.1.png
+- Airbnb Dashboard Page 2.2.png
+- Airbnb Dashboard Page 3.png
+- README.md
 
-SKILLS DEMONSTRATED
+---
 
-• Dashboard Development
+## 📁 Project Structure
 
-• Business Analysis
-
-• KPI Reporting
-
-• Interactive Reporting
-
-• Data Modeling
-
-• DAX Calculations
-
-• Trend Analysis
-
-• Customer Analytics
-
-• Market Share Analysis
-
-• Review Analytics
-
-• Data Storytelling
-
-────────────────────────────────────────────────────────
-
-PROJECT FILES
-
-• Airbnb Dataset.xlsx
-
-• Global Airbnb Performance Dashboard.pbix
-
-• Airbnb Dashboard Page 1.png
-
-• Airbnb Dashboard Page 2.1.png
-
-• Airbnb Dashboard Page 2.2.png
-
-• Airbnb Dashboard Page 3.png
-
-• README.md
-
-────────────────────────────────────────────────────────
-
-PROJECT STRUCTURE
-
+```text
 Global Airbnb Performance Dashboard
-
+│
 ├── Airbnb Dataset.xlsx
-
 ├── Global Airbnb Performance Dashboard.pbix
-
 ├── Airbnb Dashboard Page 1.png
-
 ├── Airbnb Dashboard Page 2.1.png
-
 ├── Airbnb Dashboard Page 2.2.png
-
 ├── Airbnb Dashboard Page 3.png
-
 └── README.md
+```
 
-────────────────────────────────────────────────────────
+---
 
-CONCLUSION
+## ✅ Conclusion
 
 The Global Airbnb Performance Dashboard provides a comprehensive analysis of Airbnb's growth, listing performance, customer satisfaction, pricing strategy, review behavior, and host trust indicators. The dashboard enables data-driven decision-making by highlighting market opportunities, customer preferences, seasonal travel patterns, and factors that influence platform success.
