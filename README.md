@@ -26,11 +26,6 @@
 
 ---
 
-## 🔗 GitHub Repository
-
-https://github.com/chaitanyadataanalyst-data/Airbnb_Powerbi_Dashboard
-
----
 
 ## 📌 Project Overview
 
@@ -294,34 +289,6 @@ Encourage repeat reviews and strengthen community participation.
 - Market Share Analysis
 - Review Analytics
 - Data Storytelling
-
----
-
-## 📂 Project Files
-
-- Airbnb Dataset.xlsx
-- Global Airbnb Performance Dashboard.pbix
-- Airbnb Dashboard Page 1.png
-- Airbnb Dashboard Page 2.1.png
-- Airbnb Dashboard Page 2.2.png
-- Airbnb Dashboard Page 3.png
-- README.md
-
----
-
-## 📁 Project Structure
-
-```text
-Global Airbnb Performance Dashboard
-│
-├── Airbnb Dataset.xlsx
-├── Global Airbnb Performance Dashboard.pbix
-├── Airbnb Dashboard Page 1.png
-├── Airbnb Dashboard Page 2.1.png
-├── Airbnb Dashboard Page 2.2.png
-├── Airbnb Dashboard Page 3.png
-└── README.md
-```
 
 ---
 
